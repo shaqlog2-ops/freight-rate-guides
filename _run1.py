@@ -1,0 +1,15 @@
+# -*- coding: utf-8 -*-
+import paramiko, time, sys, io
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
+key = paramiko.RSAKey.from_private_key_file(r"C:\Users\DELL\WorkBuddy\2026-07-08-17-50-21\.ssh\shaq_lighthouse_key")
+c = paramiko.SSHClient()
+c.set_missing_host_key_policy(paramiko.AutoAddPolicy())
+c.connect("43.129.193.124", username="ubuntu", pkey=key, timeout=30)
+sftp = c.open_sftp()
+sftp.put(r"C:\Users\DELL\WorkBuddy\2026-08-08-02-21-50\.workbuddy\gh-work\_remote3.py", "/tmp/_remote3.py")
+time.sleep(1)
+stdin, stdout, stderr = c.exec_command("python3 /tmp/_remote2.py", timeout=120)
+print(stdout.read().decode('utf-8', 'replace'))
+err = stderr.read().decode('utf-8', 'replace')
+if err: print("ERR:", err[:2000])
+c.close()
