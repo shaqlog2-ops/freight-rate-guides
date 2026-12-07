@@ -101,6 +101,11 @@ For shippers comparing Latin America doors in the same December 8–14 window (a
 - **East Coast South America (Buenos Aires = Santos = Montevideo = Paranaguá, Dec 8–14):** USD 4,920 (20GP) / 4,540 (40GP/40HQ) — up **USD 1,000 (+25.5% on 20GP, +28.3% on 40GP)** in one week after the late-November lows. WCSA is now the cheaper South America coast again by USD 160 on 40GP.
 - **Caribbean ladder (Dec 8–14):** Colón Free Zone 5,560/5,320 → Cartagena/Kingston/Caucedo 6,560/6,320 → Veracruz/Altamira 7,060/7,020 → Rio Haina/San Juan 7,460/7,220.
 
+### Carrier-vs-carrier and spot-market context (third-party, December 2026)
+
+- **Hapag-Lloyd GRI effective December 1, 2026: +USD 1,000 per container** on Far East → Latin America. Published new levels: South America West Coast 20' USD 5,700 / 40' USD 6,000; Mexico West Coast 20' 5,700 / 40' 6,000; South America East Coast 20' 3,900 / 40' 4,100; Central America West Coast 20' 6,500 / 40' 6,800; Caribbean 8,700. Against Hapag-Lloyd's post-GRI USD 6,000 (40') to the West Coast, the COSCO guideline in this guide (USD 4,380 per 40GP) is **USD 1,620 (−27%) lower** — carrier choice alone swings the quarter's biggest cost line.
+- **Spot band:** aggregator/forwarder pages quote China→Mexico at roughly USD 3,300–6,628 (20') and 3,900–7,246 (40') in December 2026, and a Nansha→Manzanillo spot posting showed 20GP USD 2,356 / 40GP USD 2,679 (now expired). The published COSCO guideline (4,490/4,380) sits mid-band: below the post-GRI contract levels of European carriers, well above distressed spot floor postings.
+
 <a id="cheapest-way"></a>
 ## 6. Cheapest Way to Ship from China to the Latin America West Coast
 
