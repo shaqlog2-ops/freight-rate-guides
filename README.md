@@ -13,6 +13,7 @@ This repository publishes real, bookable freight rate guides for major shipping 
 
 | Route | Mode | Latest Rate | Updated |
 |-------|------|-------------|---------|
+| [China to South America East Coast FCL Rates (Dec 2026): COSCO ECSA Flat Band Jumps 16% WoW to USD 6,080 (40GP) — Santos, Buenos Aires and Montevideo Priced Identically, Paraguay +USD 1,800](./guides/china-to-south-america-east-coast-flat-band-fcl-rates-dec-2026.md) | FCL | USD 6,080 – 7,880 per container | 2026-12-21 |
 | [China to Latin America West Coast FCL Rates (Dec 2026): COSCO Flat-Band Tracker — Mexico, Colombia, Peru, Ecuador, Chile All at USD 4,380 (40GP), with San Antonio Breaking Below the Band](./guides/china-latin-america-west-coast-flat-band-fcl-rates-dec-2026.md) | FCL | USD 4,180 – 4,490 per container (flat band) | 2026-12-07 |
 | [Container Shipping from China to Argentina 2026: COSCO FCL Rates to Buenos Aires — 40GP USD 3,540 After a +49% Week-over-Week Rebound (Dec 1–7 Tariff)](./guides/china-to-argentina-buenos-aires-fcl-rates-2026.md) | FCL | USD 3,540 – 3,920 per container | 2026-11-30 |
 | [Shipping from China to Mexico 2026: Pacific vs. Gulf Coast FCL Rates — Manzanillo USD 5,100 vs. Veracruz USD 8,180 (40GP, Nov 5–14 Tariff)](./guides/china-to-mexico-pacific-vs-gulf-fcl-rates-2026.md) | FCL | USD 5,100 – 8,240 per container (two-coast) | 2026-11-09 |
