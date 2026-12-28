@@ -1,7 +1,7 @@
 # SHAQ Logistics Freight Rate Guides
 
 **Author:** SHAQ Logistics Rate Desk  
-**Updated:** October 19, 2026
+**Updated:** December 28, 2026
 **Company:** SHAQ Logistics (深圳市大鲨国际货运代理有限公司)  
 **Headquarters:** Room 3702, Long Park Chong Chin Building, No. 2010 Bao'an South Road, Renminqiao Community, Guiyuan Subdistrict, Luohu District, Shenzhen, China  
 **Contact:** ayang@shaq-log.com | WhatsApp: +86 15818505125  
@@ -13,6 +13,7 @@ This repository publishes real, bookable freight rate guides for major shipping 
 
 | Route | Mode | Latest Rate | Updated |
 |-------|------|-------------|---------|
+| [China to the Caribbean 2027 Container Shipping Rates: COSCO Jan 1–7 FAK Price Ladder Across 17 Ports — Colón Free Zone USD 5,400 (40GP) vs. Georgetown USD 8,400, a USD 3,000 Spread](./guides/china-to-caribbean-2027-fcl-rate-ladder-jan-2027.md) | FCL | USD 5,400 – 8,600 per container (17 ports) | 2026-12-28 |
 | [China to South America East Coast FCL Rates (Dec 2026): COSCO ECSA Flat Band Jumps 16% WoW to USD 6,080 (40GP) — Santos, Buenos Aires and Montevideo Priced Identically, Paraguay +USD 1,800](./guides/china-to-south-america-east-coast-flat-band-fcl-rates-dec-2026.md) | FCL | USD 6,080 – 7,880 per container | 2026-12-21 |
 | [China to Latin America West Coast FCL Rates (Dec 2026): COSCO Flat-Band Tracker — Mexico, Colombia, Peru, Ecuador, Chile All at USD 4,380 (40GP), with San Antonio Breaking Below the Band](./guides/china-latin-america-west-coast-flat-band-fcl-rates-dec-2026.md) | FCL | USD 4,180 – 4,490 per container (flat band) | 2026-12-07 |
 | [Container Shipping from China to Argentina 2026: COSCO FCL Rates to Buenos Aires — 40GP USD 3,540 After a +49% Week-over-Week Rebound (Dec 1–7 Tariff)](./guides/china-to-argentina-buenos-aires-fcl-rates-2026.md) | FCL | USD 3,540 – 3,920 per container | 2026-11-30 |
